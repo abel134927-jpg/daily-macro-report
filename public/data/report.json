@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16 09:01",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17 09:01",
   "heroIndicators": [
     {
       "name": "S&P 500",
@@ -42,11 +42,10 @@
     },
     {
       "name": "納斯達克",
-      "value": 23106.43,
-      "change": -202.32,
-      "changePercent": -0.87,
+      "value": 23448.5,
+      "change": 342.07,
+      "changePercent": 1.48,
       "sparklineData": [
-        25372.01,
         25736.51,
         24315.0,
         24579.43,
@@ -75,16 +74,16 @@
         23334.34,
         23587.96,
         23308.75,
-        23106.43
+        23106.43,
+        23448.5
       ]
     },
     {
       "name": "道瓊斯",
-      "value": 47713.51,
-      "change": -786.04,
-      "changePercent": -1.62,
+      "value": 47916.42,
+      "change": 202.91,
+      "changePercent": 0.43,
       "sparklineData": [
-        51786.72,
         53356.12,
         51523.06,
         51285.73,
@@ -113,16 +112,16 @@
         49148.59,
         48993.88,
         48499.55,
-        47713.51
+        47713.51,
+        47916.42
       ]
     },
     {
       "name": "日經225",
-      "value": 58683.56,
-      "change": 1118.95,
-      "changePercent": 1.94,
+      "value": 58198.21,
+      "change": -485.35,
+      "changePercent": -0.83,
       "sparklineData": [
-        63290.11,
         63081.86,
         62188.63,
         61077.9,
@@ -151,16 +150,16 @@
         59354.99,
         59814.04,
         57564.61,
-        58683.56
+        58683.56,
+        58198.21
       ]
     },
     {
       "name": "黃金",
-      "value": 3715.0,
-      "change": 25.4,
-      "changePercent": 0.69,
+      "value": 3676.7,
+      "change": -61.4,
+      "changePercent": -1.64,
       "sparklineData": [
-        3940.4,
         4073.0,
         4113.5,
         4074.9,
@@ -189,16 +188,16 @@
         3745.8,
         3743.7,
         3689.6,
-        3715.0
+        3738.1,
+        3676.7
       ]
     },
     {
       "name": "WTI 原油",
-      "value": 75.89,
-      "change": -1.63,
-      "changePercent": -2.1,
+      "value": 78.71,
+      "change": 2.63,
+      "changePercent": 3.46,
       "sparklineData": [
-        96.09,
         88.12,
         90.52,
         90.83,
@@ -227,16 +226,16 @@
         81.91,
         77.2,
         77.52,
-        75.89
+        76.08,
+        78.71
       ]
     },
     {
       "name": "美元指數",
-      "value": 105.82,
-      "change": -0.1,
-      "changePercent": -0.09,
+      "value": 106.56,
+      "change": 0.84,
+      "changePercent": 0.79,
       "sparklineData": [
-        101.87,
         101.51,
         101.55,
         102.3,
@@ -265,16 +264,16 @@
         105.67,
         105.51,
         105.92,
-        105.82
+        105.72,
+        106.56
       ]
     },
     {
       "name": "Bitcoin",
-      "value": 45696.64,
-      "change": -1889.13,
-      "changePercent": -3.97,
+      "value": 44234.39,
+      "change": -1462.25,
+      "changePercent": -3.2,
       "sparklineData": [
-        65305.06,
         64855.84,
         64893.95,
         62987.27,
@@ -303,7 +302,8 @@
         46930.45,
         47602.06,
         47585.77,
-        45696.64
+        45696.64,
+        44234.39
       ]
     }
   ],
@@ -321,35 +321,35 @@
         },
         {
           "name": "納斯達克",
-          "close": 23106.43,
-          "change": -202.32,
-          "changePercent": -0.87,
-          "trend": "down",
-          "ytd": -0.56
+          "close": 23448.5,
+          "change": 342.07,
+          "changePercent": 1.48,
+          "trend": "up",
+          "ytd": 0.92
         },
         {
           "name": "道瓊斯",
-          "close": 47713.51,
-          "change": -786.04,
-          "changePercent": -1.62,
-          "trend": "down",
-          "ytd": -1.38
+          "close": 47916.42,
+          "change": 202.91,
+          "changePercent": 0.43,
+          "trend": "up",
+          "ytd": -0.96
         },
         {
           "name": "羅素2000",
-          "close": 2585.55,
-          "change": -35.03,
-          "changePercent": -1.34,
-          "trend": "down",
-          "ytd": 3.08
+          "close": 2606.77,
+          "change": 21.22,
+          "changePercent": 0.82,
+          "trend": "up",
+          "ytd": 3.93
         },
         {
           "name": "費城半導體",
-          "close": 8840.19,
-          "change": -45.89,
-          "changePercent": -0.52,
-          "trend": "down",
-          "ytd": 19.99
+          "close": 9369.93,
+          "change": 529.74,
+          "changePercent": 5.99,
+          "trend": "strong_up",
+          "ytd": 27.18
         }
       ]
     },
@@ -358,59 +358,59 @@
       "indices": [
         {
           "name": "日經225",
-          "close": 58683.56,
-          "change": 1118.95,
-          "changePercent": 1.94,
-          "trend": "up",
-          "ytd": 13.22
+          "close": 58198.21,
+          "change": -485.35,
+          "changePercent": -0.83,
+          "trend": "down",
+          "ytd": 12.28
         },
         {
           "name": "台灣加權",
-          "close": 37028.17,
-          "change": 213.78,
-          "changePercent": 0.58,
-          "trend": "up",
-          "ytd": 26.16
+          "close": 36102.06,
+          "change": -926.11,
+          "changePercent": -2.5,
+          "trend": "strong_down",
+          "ytd": 23.01
         },
         {
           "name": "香港恆生",
-          "close": 22332.37,
-          "change": 104.96,
-          "changePercent": 0.47,
-          "trend": "up",
-          "ytd": -15.21
+          "close": 22126.36,
+          "change": -206.01,
+          "changePercent": -0.92,
+          "trend": "down",
+          "ytd": -15.99
         },
         {
           "name": "上證綜指",
-          "close": 3632.58,
-          "change": 3.49,
-          "changePercent": 0.1,
-          "trend": "up",
-          "ytd": -9.71
+          "close": 3627.56,
+          "change": -5.02,
+          "changePercent": -0.14,
+          "trend": "down",
+          "ytd": -9.84
         },
         {
           "name": "深證成指",
-          "close": 10748.88,
-          "change": 64.52,
-          "changePercent": 0.6,
+          "close": 10771.87,
+          "change": 22.99,
+          "changePercent": 0.21,
           "trend": "up",
-          "ytd": -22.27
+          "ytd": -22.1
         },
         {
           "name": "韓國KOSPI",
-          "close": 5131.24,
-          "change": 66.92,
-          "changePercent": 1.32,
-          "trend": "up",
-          "ytd": 19.06
+          "close": 5010.04,
+          "change": -121.2,
+          "changePercent": -2.36,
+          "trend": "strong_down",
+          "ytd": 16.25
         },
         {
           "name": "澳洲ASX200",
-          "close": 8865.7,
-          "change": -9.1,
-          "changePercent": -0.1,
+          "close": 8838.3,
+          "change": -27.4,
+          "changePercent": -0.31,
           "trend": "down",
-          "ytd": 1.58
+          "ytd": 1.27
         }
       ]
     },
@@ -419,27 +419,27 @@
       "indices": [
         {
           "name": "印度SENSEX",
-          "close": 84602.55,
-          "change": -2.64,
-          "changePercent": -0.0,
+          "close": 84459.91,
+          "change": -142.64,
+          "changePercent": -0.17,
           "trend": "down",
-          "ytd": -0.69
+          "ytd": -0.86
         },
         {
           "name": "印度NIFTY50",
-          "close": 25931.5,
-          "change": 9.7,
-          "changePercent": 0.04,
-          "trend": "up",
-          "ytd": -0.82
+          "close": 25900.6,
+          "change": -30.9,
+          "changePercent": -0.12,
+          "trend": "down",
+          "ytd": -0.94
         },
         {
           "name": "印尼雅加達綜合",
-          "close": 5170.5,
-          "change": -23.99,
-          "changePercent": -0.46,
+          "close": 5120.5,
+          "change": -50.0,
+          "changePercent": -0.97,
           "trend": "down",
-          "ytd": -40.9
+          "ytd": -41.47
         },
         {
           "name": "泰國SET",
@@ -451,11 +451,11 @@
         },
         {
           "name": "馬來西亞KLCI",
-          "close": 1523.67,
-          "change": -8.17,
-          "changePercent": -0.53,
+          "close": 1522.6,
+          "change": -1.07,
+          "changePercent": -0.07,
           "trend": "down",
-          "ytd": -8.75
+          "ytd": -8.81
         },
         {
           "name": "菲律賓PSEi",
@@ -472,293 +472,293 @@
       "indices": [
         {
           "name": "德國DAX",
-          "close": 25358.32,
-          "change": 42.72,
-          "changePercent": 0.17,
-          "trend": "up",
-          "ytd": 3.34
+          "close": 25141.77,
+          "change": -216.55,
+          "changePercent": -0.85,
+          "trend": "down",
+          "ytd": 2.45
         },
         {
           "name": "英國FTSE100",
-          "close": 10757.7,
-          "change": -33.2,
-          "changePercent": -0.31,
+          "close": 10604.9,
+          "change": -152.8,
+          "changePercent": -1.42,
           "trend": "down",
-          "ytd": 8.11
+          "ytd": 6.57
         },
         {
           "name": "法國CAC40",
-          "close": 8216.08,
-          "change": -14.21,
-          "changePercent": -0.17,
+          "close": 8124.02,
+          "change": -92.06,
+          "changePercent": -1.12,
           "trend": "down",
-          "ytd": 0.25
+          "ytd": -0.87
         },
         {
           "name": "歐洲STOXX50",
-          "close": 6075.15,
-          "change": -0.28,
-          "changePercent": -0.0,
+          "close": 6008.3,
+          "change": -66.85,
+          "changePercent": -1.1,
           "trend": "down",
-          "ytd": 2.56
+          "ytd": 1.43
         },
         {
           "name": "瑞士SMI",
-          "close": 14834.26,
-          "change": -34.52,
-          "changePercent": -0.23,
+          "close": 14753.22,
+          "change": -81.04,
+          "changePercent": -0.55,
           "trend": "down",
-          "ytd": 11.98
+          "ytd": 11.37
         }
       ]
     }
   ],
   "news": [
     {
-      "impact": "low",
-      "sentiment": "neutral",
-      "region": "美國",
-      "titleZh": "2008年後華爾街策略師是否過度看空",
-      "titleEn": "Have strategists been overly bearish since the 2008 financial crisis?",
-      "summary": "回顧危機後策略師年度看空預測，或削弱市場對其悲觀預警的信心，影響情緒面。",
-      "source": "Yahoo Finance Video",
-      "time": "12-15 17:59",
-      "url": "https://finance.yahoo.com/video/have-strategists-been-overly-bearish-since-the-2008-financial-crisis-175902655.html"
-    },
-    {
       "impact": "high",
       "sentiment": "bear",
-      "region": "全球",
-      "titleZh": "PPI火熱推升升息機率壓制比特幣",
-      "titleEn": "How bitcoin is being affected as hot PPI lifts Fed hike odds",
-      "summary": "批發通膨升溫提高聯準會升息機率，風險資產承壓，比特幣與標普同步回落。",
-      "source": "Yahoo Finance Video",
-      "time": "12-15 17:30",
-      "url": "https://finance.yahoo.com/video/bitcoin-being-affected-hot-ppi-173000165.html"
-    },
-    {
-      "impact": "mid",
-      "sentiment": "neutral",
-      "region": "全球",
-      "titleZh": "比特幣震盪加劇恐進一步失控",
-      "titleEn": "Bitcoin's roller-coaster ride could get even wilder",
-      "summary": "比特幣一度跌破44,000美元後反彈，波動加劇令交易者宜謹慎，加密風險溢價上升。",
-      "source": "Yahoo Finance Video",
-      "time": "12-15 16:25",
-      "url": "https://finance.yahoo.com/video/bitcoins-roller-coaster-ride-could-get-even-wilder-162511905.html"
-    },
-    {
-      "impact": "mid",
-      "sentiment": "bear",
       "region": "美國",
-      "titleZh": "臨近退休持股過高遇AI回調風險",
-      "titleEn": "The WSJ Found a 55-Year-Old With 80% in Stocks. At 55 You Can Ride Out an AI Crash. At 63 You Can’t",
-      "summary": "臨近退休者股票部位偏高，AI行情鬆動下，55歲與63歲承受能力差異顯著，凸顯配置風險。",
+      "titleZh": "道指與納指抹平2026年全部漲幅",
+      "titleEn": "The Dow and Nasdaq Have Now Wiped Out All of Their 2026 Gains",
+      "summary": "連跌五日消除年內漲幅，通脹數據與中國報告加劇拋售，大型科技股拖累指數，小型股相對抗跌。",
       "source": "24/7 Wall St.",
-      "time": "12-15 21:19",
-      "url": "https://247wallst.com/investing/2026/12/15/the-wsj-found-a-55-year-old-with-80-in-stocks-at-55-you-can-ride-out-an-ai-crash-at-63-you-cant/"
+      "time": "12-16 19:43",
+      "url": "https://247wallst.com/investing/2026/12/16/the-dow-and-nasdaq-have-now-wiped-out-all-of-their-2026-gains/"
     },
     {
       "impact": "mid",
       "sentiment": "bull",
       "region": "全球",
-      "titleZh": "Burry稱黃金終將發揮作用且跑贏標普",
+      "titleZh": "Burry看好黃金表現跑贏標普500",
       "titleEn": "Michael Burry Said Gold ‘Will Serve Its Purpose. It Always Has.’ $100,000 in Gold the Day of His 2021 Post Grew to $210,976 by Dec. 11, Beating the S&P 500",
-      "summary": "Burry看好黃金保值功能，2021年以來黃金基金回報超越標普，支撐黃金避險配置需求。",
+      "summary": "Burry長期看多黃金，其2021年論述至今黃金基金回報逾倍，跑贏標普500，強化避險資產配置吸引力。",
       "source": "24/7 Wall St.",
       "time": "12-15 23:53",
       "url": "https://247wallst.com/personal-finance/2026/12/15/michael-burry-said-gold-will-serve-its-purpose-it-always-has-100000-in-gold-the-day-of-his-2021-post-grew-to-210976-by-dec-11-beating-the-sp-500/"
     },
     {
-      "impact": "high",
-      "sentiment": "bear",
-      "region": "美國",
-      "titleZh": "聯準會憂慮拖累道指2026年轉跌",
-      "titleEn": "Dow Turns Red for 2026 as Fed Fears Drag Stocks",
-      "summary": "聯準會政策擔憂壓制股市，道指年內由漲轉跌，市場風險偏好降溫，短線承壓。",
-      "source": "The Wall Street Journal",
-      "time": "12-15 22:35",
-      "url": "https://www.wsj.com/finance/investing/dow-turns-red-for-2026-as-fed-fears-drag-stocks-959fbae0?siteid=yhoof2&yptr=yahoo"
-    },
-    {
       "impact": "mid",
       "sentiment": "bear",
-      "region": "美國",
-      "titleZh": "甲骨文財報難敵黏性通膨數據",
-      "titleEn": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data",
-      "summary": "批發通膨數據黏性壓制市場，輝達跌至年度新低，科技股拖累大盤表現。",
-      "source": "Motley Fool",
-      "time": "12-15 22:38",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-oracle-s-surge-isn-t-enough-to-overcome-sticky-inflation-data/"
-    },
-    {
-      "impact": "high",
-      "sentiment": "bear",
-      "region": "美國",
-      "titleZh": "道指回吐年內漲幅輝達拖累大盤",
-      "titleEn": "Stock market today: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia stock falls, Fed angst grips markets",
-      "summary": "輝達股價下跌疊加聯準會焦慮，道指抹去年內漲幅，標普與納指同步下挫。",
-      "source": "Yahoo Finance",
-      "time": "12-15 09:30",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html"
+      "region": "全球",
+      "titleZh": "原油震盪：供應過剩預期壓制反彈",
+      "titleEn": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next",
+      "summary": "油價反彈但市場轉向押注供應過剩，海灣航運攻擊僅帶來短暫提振，能源股如康菲石油恐承壓。",
+      "source": "24/7 Wall St.",
+      "time": "12-16 14:20",
+      "url": "https://247wallst.com/investing/2026/12/16/crude-oil-prices-today-whats-driving-wti-and-what-investors-should-watch-next-3/"
     },
     {
       "impact": "mid",
       "sentiment": "bear",
       "region": "全球",
-      "titleZh": "黃金最新拋售暴露聯準會難題",
-      "titleEn": "Gold's Latest Selloff Exposes a Growing Fed Problem",
-      "summary": "黃金遭拋售反映經濟逆風加劇，市場對聯準會政策路徑疑慮升溫，避險需求波動。",
-      "source": "GuruFocus.com",
-      "time": "12-15 12:19",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/golds-latest-selloff-exposes-growing-121930780.html"
+      "titleZh": "比特幣徘徊4.2萬美元上方，聯儲加息與AI憂慮施壓",
+      "titleEn": "Bitcoin hovers above $42,000 as Fed rate hikes and AI jitters hit crypto",
+      "summary": "比特幣因AI交易動搖與貨幣政策收緊而下跌，加密市場風險偏好降溫，短期仍受宏觀壓力牽制。",
+      "source": "Yahoo Finance",
+      "time": "12-16 16:38",
+      "url": "https://finance.yahoo.com/markets/article/bitcoin-sinks-further-to-42000-163840678.html"
     },
     {
       "impact": "low",
       "sentiment": "neutral",
       "region": "全球",
-      "titleZh": "黃金ETF選擇：成本流動性與結構比較",
-      "titleEn": "Choosing the right gold ETF: cost, liquidity, and structure compared",
-      "summary": "實體黃金ETF過去一年跌約15%，回報相近，成本與結構成挑選關鍵，影響配置效率。",
-      "source": "Investing.com",
-      "time": "12-15 21:03",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/choosing-gold-etf-cost-liquidity-210348502.html"
+      "titleZh": "比特幣痛苦指標重現極端讀數",
+      "titleEn": "Bitcoin's pain gauge revisits an old extreme",
+      "summary": "K33數據顯示比特幣虧損供應比例回升至歷史極端，暗示拋壓接近尾聲，或為反向布局提供參考。",
+      "source": "Yahoo Finance Video",
+      "time": "12-16 17:00",
+      "url": "https://finance.yahoo.com/video/bitcoins-pain-gauge-revisits-old-170000268.html"
+    },
+    {
+      "impact": "high",
+      "sentiment": "bear",
+      "region": "美國",
+      "titleZh": "56%基金經理預期大型科技商削減AI支出",
+      "titleEn": "56% of Fund Managers Now Expect Big Tech to Cut AI Spending",
+      "summary": "基金經理一邊加倉股票一邊押注AI支出降溫，QQQ持倉面臨盈利電話會與價格水平的關鍵考驗。",
+      "source": "24/7 Wall St.",
+      "time": "12-16 19:20",
+      "url": "https://247wallst.com/investing/2026/12/16/56-of-fund-managers-now-expect-big-tech-to-cut-ai-spending/"
+    },
+    {
+      "impact": "mid",
+      "sentiment": "neutral",
+      "region": "美國",
+      "titleZh": "QQQ將納入Anthropic，時機引爭議",
+      "titleEn": "QQQ Holders Start Owning Anthropic on Dec. 21, After the Stock Already Ran 62.2% Above Its $83 IPO Price",
+      "summary": "QQQ於12月21日納入已較IPO價漲62%的Anthropic，被動資金高位接盤，指數基金買入時點受質疑。",
+      "source": "24/7 Wall St.",
+      "time": "12-16 20:33",
+      "url": "https://247wallst.com/investing/etf/2026/12/16/qqq-holders-start-owning-anthropic-on-dec-21-after-the-stock-already-ran-62-2-above-its-83-ipo-price/"
+    },
+    {
+      "impact": "low",
+      "sentiment": "bull",
+      "region": "全球",
+      "titleZh": "達利歐見證金價脫鉤美元後漲逾百倍",
+      "titleEn": "On Aug. 15, 1971, Gold’s Official Price Was $35 an Ounce. A 22-Year-Old Ray Dalio Was on the Stock Exchange Floor the Next Morning. Gold Has Since Risen More Than 100 Times",
+      "summary": "1971年金價脫鉤美元以來累漲逾107倍，達利歐親歷此變局，凸顯黃金長期抗通脹與貨幣貶值的價值。",
+      "source": "24/7 Wall St.",
+      "time": "12-17 00:08",
+      "url": "https://247wallst.com/personal-finance/2026/12/16/on-aug-15-1971-golds-official-price-was-35-an-ounce-a-22-year-old-ray-dalio-was-on-the-stock-exchange-floor-the-next-morning-gold-has-since-risen-more-than-100-times/"
+    },
+    {
+      "impact": "low",
+      "sentiment": "bull",
+      "region": "美國",
+      "titleZh": "退休者20萬美元投黃金五年增值逾倍",
+      "titleEn": "At 61, She Put $200,000 Into Gold. Five Years Later, the 66-Year-Old Retiree Has About $409,000, About $89,000 More Than an S&P 500 Fund Made",
+      "summary": "66歲退休者五年前投入黃金現值約40.9萬美元，跑贏標普500基金，顯示黃金在退休組合中的配置價值。",
+      "source": "24/7 Wall St.",
+      "time": "12-16 04:23",
+      "url": "https://247wallst.com/personal-finance/2026/12/15/at-61-she-put-200000-into-gold-five-years-later-the-66-year-old-retiree-has-about-409000-about-89000-more-than-an-sp-500-fund-made/"
+    },
+    {
+      "impact": "mid",
+      "sentiment": "bull",
+      "region": "美國",
+      "titleZh": "道指期貨：AI領漲反彈，關注美光財報",
+      "titleEn": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
+      "summary": "AI股推動市場反彈，美光財報與商務部長作證成焦點，特斯拉加州動作受矚目，F5與10X Genomics領銜買盤。",
+      "source": "Investor's Business Daily",
+      "time": "12-17 00:47",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo"
     }
   ],
   "commodities": [
     {
       "name": "黃金",
-      "price": 3715.0,
-      "change": 25.4,
-      "changePercent": 0.69,
-      "trend": "up"
+      "price": 3676.7,
+      "change": -61.4,
+      "changePercent": -1.64,
+      "trend": "down"
     },
     {
       "name": "白銀",
-      "price": 42.8,
-      "change": 1.07,
-      "changePercent": 2.56,
-      "trend": "strong_up"
+      "price": 42.62,
+      "change": -0.32,
+      "changePercent": -0.75,
+      "trend": "down"
     },
     {
       "name": "原油(WTI)",
-      "price": 75.89,
-      "change": -1.63,
-      "changePercent": -2.1,
-      "trend": "strong_down"
+      "price": 78.71,
+      "change": 2.63,
+      "changePercent": 3.46,
+      "trend": "strong_up"
     },
     {
       "name": "布蘭特原油",
-      "price": 81.81,
-      "change": -2.97,
-      "changePercent": -3.5,
-      "trend": "strong_down"
+      "price": 84.83,
+      "change": 1.66,
+      "changePercent": 2.0,
+      "trend": "up"
     },
     {
       "name": "銅",
-      "price": 5.3,
-      "change": 0.07,
-      "changePercent": 1.34,
+      "price": 5.34,
+      "change": 0.1,
+      "changePercent": 1.85,
       "trend": "up"
     },
     {
       "name": "天然氣",
-      "price": 3.89,
-      "change": -0.05,
-      "changePercent": -1.19,
-      "trend": "down"
+      "price": 3.93,
+      "change": 0.07,
+      "changePercent": 1.92,
+      "trend": "up"
     }
   ],
   "forex": [
     {
       "name": "美元指數",
-      "rate": 105.825,
-      "change": -0.095,
-      "changePercent": -0.09,
-      "trend": "down"
+      "rate": 106.557,
+      "change": 0.837,
+      "changePercent": 0.79,
+      "trend": "up"
     },
     {
       "name": "EUR/USD",
-      "rate": 1.0743,
-      "change": -0.0042,
-      "changePercent": -0.39,
-      "trend": "down"
+      "rate": 1.076,
+      "change": 0.0016,
+      "changePercent": 0.15,
+      "trend": "up"
     },
     {
       "name": "USD/JPY",
-      "rate": 161.762,
-      "change": 0.352,
-      "changePercent": 0.22,
+      "rate": 161.793,
+      "change": 0.031,
+      "changePercent": 0.02,
       "trend": "up"
     },
     {
       "name": "GBP/USD",
-      "rate": 1.2849,
-      "change": -0.0069,
-      "changePercent": -0.53,
+      "rate": 1.2841,
+      "change": -0.0008,
+      "changePercent": -0.06,
       "trend": "down"
     },
     {
       "name": "USD/CNY",
-      "rate": 6.6781,
-      "change": 0.0,
-      "changePercent": 0.0,
-      "trend": "neutral"
+      "rate": 6.7004,
+      "change": 0.0223,
+      "changePercent": 0.33,
+      "trend": "up"
     },
     {
       "name": "USD/TWD",
-      "rate": 33.0546,
-      "change": 0.0102,
-      "changePercent": 0.03,
+      "rate": 33.1039,
+      "change": 0.0493,
+      "changePercent": 0.15,
       "trend": "up"
     }
   ],
   "bonds": [
     {
       "name": "美國3月期",
-      "yield": 4.272,
-      "change": 0.009,
-      "changePercent": 0.21,
+      "yield": 4.275,
+      "change": 0.003,
+      "changePercent": 0.07,
       "trend": "up"
     },
     {
       "name": "美國5年期",
-      "yield": 4.673,
-      "change": -0.032,
-      "changePercent": -0.68,
-      "trend": "down"
+      "yield": 4.725,
+      "change": 0.052,
+      "changePercent": 1.11,
+      "trend": "up"
     },
     {
       "name": "美國10年期",
-      "yield": 4.839,
-      "change": -0.02,
-      "changePercent": -0.41,
-      "trend": "down"
+      "yield": 4.895,
+      "change": 0.056,
+      "changePercent": 1.16,
+      "trend": "up"
     },
     {
       "name": "美國30年期",
-      "yield": 5.243,
-      "change": 0.001,
-      "changePercent": 0.02,
+      "yield": 5.298,
+      "change": 0.055,
+      "changePercent": 1.05,
       "trend": "up"
     }
   ],
   "sentiment": {
     "fearGreed": {
-      "current": 22.1,
-      "previous": 23.9,
-      "weekAgo": 29.3,
-      "monthAgo": 37.4,
-      "yearAgo": 49.3,
+      "current": 22.6,
+      "previous": 22.1,
+      "weekAgo": 27.9,
+      "monthAgo": 31.1,
+      "yearAgo": 46.4,
       "label": "extreme fear"
     },
     "vix": {
-      "value": 25.4,
-      "label": "高波動"
+      "value": 23.77,
+      "label": "中高波動"
     },
-    "tenYearYield": 4.839,
-    "dollarIndex": 105.82,
-    "yieldSpread": 0.166,
+    "tenYearYield": 4.895,
+    "dollarIndex": 106.56,
+    "yieldSpread": 0.17,
     "economicCycle": {
       "phase": "recession",
       "phaseZh": "衰退期",
@@ -770,10 +770,10 @@
     {
       "name": "美國",
       "etf": "SPY",
-      "daily": "-356.1億",
-      "weekly": "-610.6億",
-      "monthly": "-1291.5億",
-      "ytd": "+1667.1億",
+      "daily": "-512.9億",
+      "weekly": "-1257.8億",
+      "monthly": "-1822.1億",
+      "ytd": "+1154.2億",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
@@ -782,10 +782,10 @@
     {
       "name": "歐洲",
       "etf": "VGK",
-      "daily": "-1.81億",
-      "weekly": "-1.94億",
-      "monthly": "+4.52億",
-      "ytd": "+35.5億",
+      "daily": "-1.40億",
+      "weekly": "-4.68億",
+      "monthly": "+2.76億",
+      "ytd": "+34.1億",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "up",
@@ -794,10 +794,10 @@
     {
       "name": "日本",
       "etf": "EWJ",
-      "daily": "-3.17億",
-      "weekly": "-2.69億",
-      "monthly": "-10.3億",
-      "ytd": "+110.6億",
+      "daily": "-2.46億",
+      "weekly": "-7.32億",
+      "monthly": "-14.2億",
+      "ytd": "+107.7億",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
@@ -806,10 +806,10 @@
     {
       "name": "中國/港股",
       "etf": "FXI",
-      "daily": "-7.35億",
-      "weekly": "-6.80億",
-      "monthly": "-35.2億",
-      "ytd": "+34.5億",
+      "daily": "-7.27億",
+      "weekly": "-18.3億",
+      "monthly": "-45.9億",
+      "ytd": "+26.6億",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
@@ -818,10 +818,10 @@
     {
       "name": "台灣",
       "etf": "EWT",
-      "daily": "-7.75億",
-      "weekly": "-2.94億",
-      "monthly": "-7.43億",
-      "ytd": "+118.7億",
+      "daily": "-8.64億",
+      "weekly": "-13.2億",
+      "monthly": "-16.9億",
+      "ytd": "+99.1億",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
@@ -830,46 +830,46 @@
     {
       "name": "韓國",
       "etf": "EWY",
-      "daily": "-17.2億",
-      "weekly": "-11.2億",
-      "monthly": "+3.68億",
-      "ytd": "+363.5億",
+      "daily": "-10.8億",
+      "weekly": "-27.4億",
+      "monthly": "-14.6億",
+      "ytd": "+310.8億",
+      "dailyDirection": "down",
+      "weeklyDirection": "down",
+      "monthlyDirection": "down",
+      "ytdDirection": "up"
+    },
+    {
+      "name": "印度",
+      "etf": "INDA",
+      "daily": "-1.64億",
+      "weekly": "-2.24億",
+      "monthly": "+11.1億",
+      "ytd": "+1.84億",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "up",
       "ytdDirection": "up"
     },
     {
-      "name": "印度",
-      "etf": "INDA",
-      "daily": "-1.04億",
-      "weekly": "+8312萬",
-      "monthly": "+15.6億",
-      "ytd": "+3.49億",
-      "dailyDirection": "down",
-      "weeklyDirection": "up",
-      "monthlyDirection": "up",
-      "ytdDirection": "up"
-    },
-    {
       "name": "新興市場",
       "etf": "VWO",
-      "daily": "-5.64億",
-      "weekly": "+7.01億",
-      "monthly": "-6.69億",
-      "ytd": "+91.1億",
+      "daily": "-6.83億",
+      "weekly": "-10.2億",
+      "monthly": "-17.0億",
+      "ytd": "+84.2億",
       "dailyDirection": "down",
-      "weeklyDirection": "up",
+      "weeklyDirection": "down",
       "monthlyDirection": "down",
       "ytdDirection": "up"
     },
     {
       "name": "印尼",
       "etf": "EIDO",
-      "daily": "-2671萬",
-      "weekly": "-2838萬",
-      "monthly": "-2765萬",
-      "ytd": "-1.98億",
+      "daily": "-989萬",
+      "weekly": "-4337萬",
+      "monthly": "-3418萬",
+      "ytd": "-2.03億",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
@@ -878,10 +878,10 @@
     {
       "name": "越南",
       "etf": "VNM",
-      "daily": "-313萬",
-      "weekly": "-988萬",
-      "monthly": "-2893萬",
-      "ytd": "-3.80億",
+      "daily": "-102萬",
+      "weekly": "-1762萬",
+      "monthly": "-2932萬",
+      "ytd": "-3.81億",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
@@ -890,10 +890,10 @@
     {
       "name": "泰國",
       "etf": "THD",
-      "daily": "-6633萬",
-      "weekly": "-6713萬",
-      "monthly": "-8767萬",
-      "ytd": "+2156萬",
+      "daily": "-268萬",
+      "weekly": "-6895萬",
+      "monthly": "-8995萬",
+      "ytd": "+1858萬",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
@@ -902,10 +902,10 @@
     {
       "name": "馬來西亞",
       "etf": "EWM",
-      "daily": "-745萬",
-      "weekly": "-918萬",
-      "monthly": "-2271萬",
-      "ytd": "+1699萬",
+      "daily": "-373萬",
+      "weekly": "-1621萬",
+      "monthly": "-2835萬",
+      "ytd": "+1288萬",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
@@ -914,10 +914,10 @@
     {
       "name": "菲律賓",
       "etf": "EPHE",
-      "daily": "-228萬",
-      "weekly": "-783萬",
-      "monthly": "-1978萬",
-      "ytd": "-5273萬",
+      "daily": "-97.6萬",
+      "weekly": "-803萬",
+      "monthly": "-2097萬",
+      "ytd": "-5330萬",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
@@ -926,10 +926,10 @@
     {
       "name": "澳洲",
       "etf": "EWA",
-      "daily": "-5641萬",
-      "weekly": "-6918萬",
-      "monthly": "-3.55億",
-      "ytd": "+9.29億",
+      "daily": "-8121萬",
+      "weekly": "-1.73億",
+      "monthly": "-4.37億",
+      "ytd": "+8.31億",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
@@ -940,10 +940,10 @@
     {
       "name": "資訊科技",
       "etf": "XLK",
-      "daily": "-16.8億",
-      "weekly": "-12.0億",
-      "monthly": "-39.7億",
-      "ytd": "+166.3億",
+      "daily": "-17.6億",
+      "weekly": "-34.4億",
+      "monthly": "-55.5億",
+      "ytd": "+148.7億",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
@@ -952,10 +952,10 @@
     {
       "name": "公用事業",
       "etf": "XLU",
-      "daily": "-2.73億",
-      "weekly": "-27.3億",
-      "monthly": "-13.7億",
-      "ytd": "-8641萬",
+      "daily": "-11.3億",
+      "weekly": "-30.3億",
+      "monthly": "-29.2億",
+      "ytd": "-12.2億",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
@@ -964,10 +964,10 @@
     {
       "name": "金融",
       "etf": "XLF",
-      "daily": "-25.7億",
-      "weekly": "-61.4億",
-      "monthly": "-153.3億",
-      "ytd": "-259.8億",
+      "daily": "-40.3億",
+      "weekly": "-117.9億",
+      "monthly": "-209.0億",
+      "ytd": "-300.1億",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
@@ -976,10 +976,10 @@
     {
       "name": "工業",
       "etf": "XLI",
-      "daily": "-12.2億",
-      "weekly": "-17.6億",
-      "monthly": "-21.0億",
-      "ytd": "+65.9億",
+      "daily": "-15.0億",
+      "weekly": "-37.6億",
+      "monthly": "-33.7億",
+      "ytd": "+50.9億",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
@@ -988,10 +988,10 @@
     {
       "name": "能源",
       "etf": "XLE",
-      "daily": "-18.3億",
-      "weekly": "-54.3億",
-      "monthly": "-189.3億",
-      "ytd": "+77.9億",
+      "daily": "-24.3億",
+      "weekly": "-82.0億",
+      "monthly": "-225.4億",
+      "ytd": "+53.7億",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
@@ -1000,10 +1000,10 @@
     {
       "name": "非必需消費",
       "etf": "XLY",
-      "daily": "-4.34億",
-      "weekly": "-12.8億",
-      "monthly": "-16.6億",
-      "ytd": "-29.8億",
+      "daily": "-6.72億",
+      "weekly": "-23.7億",
+      "monthly": "-22.1億",
+      "ytd": "-36.5億",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
@@ -1012,10 +1012,10 @@
     {
       "name": "通訊服務",
       "etf": "XLC",
-      "daily": "-6.48億",
-      "weekly": "-2.25億",
-      "monthly": "-15.4億",
-      "ytd": "-78.8億",
+      "daily": "-5.06億",
+      "weekly": "-12.0億",
+      "monthly": "-21.9億",
+      "ytd": "-83.9億",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
@@ -1024,10 +1024,10 @@
     {
       "name": "房地產",
       "etf": "XLRE",
-      "daily": "-3.01億",
-      "weekly": "-5.89億",
-      "monthly": "-11.6億",
-      "ytd": "-13.7億",
+      "daily": "-2.58億",
+      "weekly": "-8.51億",
+      "monthly": "-14.2億",
+      "ytd": "-16.3億",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
@@ -1036,10 +1036,10 @@
     {
       "name": "原材料",
       "etf": "XLB",
-      "daily": "-5.19億",
-      "weekly": "-18.7億",
-      "monthly": "-31.9億",
-      "ytd": "+52.8億",
+      "daily": "-6.45億",
+      "weekly": "-21.9億",
+      "monthly": "-37.4億",
+      "ytd": "+46.3億",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
@@ -1048,10 +1048,10 @@
     {
       "name": "醫療保健",
       "etf": "XLV",
-      "daily": "-13.4億",
-      "weekly": "-58.2億",
-      "monthly": "-124.9億",
-      "ytd": "-127.4億",
+      "daily": "-23.8億",
+      "weekly": "-74.1億",
+      "monthly": "-156.4億",
+      "ytd": "-151.1億",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
@@ -1060,10 +1060,10 @@
     {
       "name": "必需消費",
       "etf": "XLP",
-      "daily": "-8.06億",
-      "weekly": "-34.5億",
-      "monthly": "-45.2億",
-      "ytd": "+25.4億",
+      "daily": "-14.5億",
+      "weekly": "-43.4億",
+      "monthly": "-76.7億",
+      "ytd": "+11.0億",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
@@ -1074,10 +1074,10 @@
     {
       "name": "1-3年國債",
       "etf": "SHY",
-      "daily": "+3.95億",
-      "weekly": "+6.63億",
-      "monthly": "+4.25億",
-      "ytd": "-73.0億",
+      "daily": "+2.55億",
+      "weekly": "+10.9億",
+      "monthly": "+9.64億",
+      "ytd": "-70.5億",
       "dailyDirection": "up",
       "weeklyDirection": "up",
       "monthlyDirection": "up",
@@ -1086,22 +1086,22 @@
     {
       "name": "3-7年國債",
       "etf": "IEI",
-      "daily": "+1.74億",
-      "weekly": "+2.05億",
-      "monthly": "-1.62億",
-      "ytd": "-11.6億",
+      "daily": "+2.65億",
+      "weekly": "+6.50億",
+      "monthly": "+2.85億",
+      "ytd": "-9.00億",
       "dailyDirection": "up",
       "weeklyDirection": "up",
-      "monthlyDirection": "down",
+      "monthlyDirection": "up",
       "ytdDirection": "down"
     },
     {
       "name": "7-10年國債",
       "etf": "IEF",
-      "daily": "+7.61億",
-      "weekly": "+8123萬",
-      "monthly": "+8.75億",
-      "ytd": "-71.5億",
+      "daily": "+7.00億",
+      "weekly": "+15.2億",
+      "monthly": "+19.7億",
+      "ytd": "-64.5億",
       "dailyDirection": "up",
       "weeklyDirection": "up",
       "monthlyDirection": "up",
@@ -1110,35 +1110,35 @@
     {
       "name": "10-20年國債",
       "etf": "TLH",
-      "daily": "+1.03億",
-      "weekly": "-3598萬",
-      "monthly": "-1685萬",
-      "ytd": "-17.4億",
-      "dailyDirection": "up",
-      "weeklyDirection": "down",
-      "monthlyDirection": "down",
-      "ytdDirection": "down"
-    },
-    {
-      "name": "20年+國債",
-      "etf": "TLT",
-      "daily": "+21.9億",
-      "weekly": "+10.6億",
-      "monthly": "+10.9億",
-      "ytd": "-12.3億",
+      "daily": "+1.07億",
+      "weekly": "+2.08億",
+      "monthly": "+1.66億",
+      "ytd": "-16.4億",
       "dailyDirection": "up",
       "weeklyDirection": "up",
       "monthlyDirection": "up",
       "ytdDirection": "down"
     },
     {
+      "name": "20年+國債",
+      "etf": "TLT",
+      "daily": "+22.8億",
+      "weekly": "+51.7億",
+      "monthly": "+33.2億",
+      "ytd": "+10.6億",
+      "dailyDirection": "up",
+      "weeklyDirection": "up",
+      "monthlyDirection": "up",
+      "ytdDirection": "up"
+    },
+    {
       "name": "投資級債",
       "etf": "LQD",
-      "daily": "-2.47億",
-      "weekly": "-42.5億",
-      "monthly": "-58.7億",
-      "ytd": "-271.8億",
-      "dailyDirection": "down",
+      "daily": "+16.6億",
+      "weekly": "-5.39億",
+      "monthly": "-32.0億",
+      "ytd": "-255.2億",
+      "dailyDirection": "up",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
       "ytdDirection": "down"
@@ -1146,10 +1146,10 @@
     {
       "name": "非投資等債",
       "etf": "HYG",
-      "daily": "-5.44億",
-      "weekly": "-20.9億",
-      "monthly": "-189.0億",
-      "ytd": "-98.8億",
+      "daily": "-5.05億",
+      "weekly": "-31.0億",
+      "monthly": "-172.5億",
+      "ytd": "-103.9億",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
@@ -1158,10 +1158,10 @@
     {
       "name": "新興債",
       "etf": "EMB",
-      "daily": "-1.84億",
-      "weekly": "-5.78億",
-      "monthly": "-28.3億",
-      "ytd": "-58.6億",
+      "daily": "-7501萬",
+      "weekly": "-5.38億",
+      "monthly": "-28.2億",
+      "ytd": "-59.4億",
       "dailyDirection": "down",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
@@ -1170,11 +1170,11 @@
     {
       "name": "新興美元債",
       "etf": "VWOB",
-      "daily": "-2575萬",
-      "weekly": "-6942萬",
-      "monthly": "-1.99億",
+      "daily": "+0",
+      "weekly": "-5776萬",
+      "monthly": "-2.03億",
       "ytd": "-4.21億",
-      "dailyDirection": "down",
+      "dailyDirection": "up",
       "weeklyDirection": "down",
       "monthlyDirection": "down",
       "ytdDirection": "down"
@@ -1182,81 +1182,73 @@
     {
       "name": "新興本地債",
       "etf": "EMLC",
-      "daily": "+0",
-      "weekly": "+4452萬",
-      "monthly": "-2.70億",
+      "daily": "+2450",
+      "weekly": "-1431萬",
+      "monthly": "-2.93億",
       "ytd": "-8.52億",
       "dailyDirection": "up",
-      "weeklyDirection": "up",
+      "weeklyDirection": "down",
       "monthlyDirection": "down",
       "ytdDirection": "down"
     }
   ],
   "hotStocksInflow": [],
-  "hotStocksOutflow": [
-    {
-      "name": "Boeing",
-      "symbol": "BA",
-      "price": 151.17,
-      "changePercent": -5.44,
-      "volumeRatio": 2.73
-    }
-  ],
+  "hotStocksOutflow": [],
   "crypto": [
     {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "price": 45696.64,
-      "change": -1889.13,
-      "changePercent": -3.97,
+      "price": 44234.39,
+      "change": -1462.25,
+      "changePercent": -3.2,
       "trend": "strong_down"
     },
     {
       "name": "Ethereum",
       "symbol": "ETH",
-      "price": 1383.44,
-      "change": -86.09,
-      "changePercent": -5.86,
-      "trend": "strong_down"
+      "price": 1379.59,
+      "change": -3.85,
+      "changePercent": -0.28,
+      "trend": "down"
     },
     {
       "name": "BNB",
       "symbol": "BNB",
-      "price": 434.73,
-      "change": -14.78,
-      "changePercent": -3.29,
-      "trend": "strong_down"
+      "price": 430.64,
+      "change": -4.09,
+      "changePercent": -0.94,
+      "trend": "down"
     },
     {
       "name": "Solana",
       "symbol": "SOL",
-      "price": 55.79,
-      "change": -1.68,
-      "changePercent": -2.92,
-      "trend": "strong_down"
+      "price": 54.87,
+      "change": -0.93,
+      "changePercent": -1.66,
+      "trend": "down"
     },
     {
       "name": "XRP",
       "symbol": "XRP",
       "price": 0.74,
-      "change": -0.04,
-      "changePercent": -5.21,
-      "trend": "strong_down"
+      "change": -0.0,
+      "changePercent": -0.49,
+      "trend": "down"
     },
     {
       "name": "Cardano",
       "symbol": "ADA",
       "price": 0.12,
-      "change": -0.01,
-      "changePercent": -4.97,
-      "trend": "strong_down"
+      "change": 0.0,
+      "changePercent": 1.71,
+      "trend": "up"
     },
     {
       "name": "Dogecoin",
       "symbol": "DOGE",
-      "price": 0.05,
+      "price": 0.04,
       "change": -0.0,
-      "changePercent": -4.47,
+      "changePercent": -3.52,
       "trend": "strong_down"
     }
   ]
