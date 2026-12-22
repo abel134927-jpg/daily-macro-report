@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21 09:01",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22 09:00",
   "heroIndicators": [
     {
       "name": "S&P 500",
-      "value": 7301.33,
-      "change": 104.73,
-      "changePercent": 1.46,
+      "value": 7349.16,
+      "change": 47.83,
+      "changePercent": 0.66,
       "sparklineData": [
-        7376.86,
         7549.94,
         7520.93,
         7619.38,
@@ -37,16 +36,16 @@
         6893.46,
         6974.08,
         7196.6,
-        7301.33
+        7301.33,
+        7349.16
       ]
     },
     {
       "name": "納斯達克",
-      "value": 24888.18,
-      "change": 468.0,
-      "changePercent": 1.92,
+      "value": 25017.28,
+      "change": 129.1,
+      "changePercent": 0.52,
       "sparklineData": [
-        24579.43,
         25253.14,
         25065.87,
         25466.19,
@@ -75,16 +74,16 @@
         23106.43,
         23448.5,
         24420.18,
-        24888.18
+        24888.18,
+        25017.28
       ]
     },
     {
       "name": "道瓊斯",
-      "value": 49574.63,
-      "change": 600.84,
-      "changePercent": 1.23,
+      "value": 49799.83,
+      "change": 225.2,
+      "changePercent": 0.45,
       "sparklineData": [
-        51285.73,
         52389.75,
         52231.89,
         52486.49,
@@ -113,7 +112,8 @@
         47713.51,
         47916.42,
         48973.79,
-        49574.63
+        49574.63,
+        49799.83
       ]
     },
     {
@@ -156,9 +156,9 @@
     },
     {
       "name": "黃金",
-      "value": 3702.7,
-      "change": 24.8,
-      "changePercent": 0.67,
+      "value": 3631.9,
+      "change": -46.0,
+      "changePercent": -1.25,
       "sparklineData": [
         4114.5,
         4030.2,
@@ -189,14 +189,14 @@
         3638.8,
         3734.6,
         3677.9,
-        3702.7
+        3631.9
       ]
     },
     {
       "name": "WTI 原油",
-      "value": 80.91,
-      "change": -0.34,
-      "changePercent": -0.42,
+      "value": 81.77,
+      "change": 0.52,
+      "changePercent": 0.64,
       "sparklineData": [
         86.85,
         86.04,
@@ -227,14 +227,14 @@
         78.34,
         81.51,
         81.25,
-        80.91
+        81.77
       ]
     },
     {
       "name": "美元指數",
-      "value": 106.27,
-      "change": -0.02,
-      "changePercent": -0.02,
+      "value": 106.17,
+      "change": -0.12,
+      "changePercent": -0.11,
       "sparklineData": [
         101.65,
         102.23,
@@ -265,16 +265,15 @@
         106.62,
         106.05,
         106.29,
-        106.27
+        106.17
       ]
     },
     {
       "name": "Bitcoin",
-      "value": 47046.84,
-      "change": 1344.01,
-      "changePercent": 2.94,
+      "value": 46406.33,
+      "change": -640.51,
+      "changePercent": -1.36,
       "sparklineData": [
-        58798.98,
         60094.09,
         61161.91,
         61210.98,
@@ -303,7 +302,8 @@
         43988.54,
         44772.54,
         45702.83,
-        47046.84
+        47046.84,
+        46406.33
       ]
     }
   ],
@@ -313,43 +313,43 @@
       "indices": [
         {
           "name": "S&P 500",
-          "close": 7301.33,
-          "change": 104.73,
-          "changePercent": 1.46,
+          "close": 7349.16,
+          "change": 47.83,
+          "changePercent": 0.66,
           "trend": "up",
-          "ytd": 6.46
+          "ytd": 7.15
         },
         {
           "name": "納斯達克",
-          "close": 24888.18,
-          "change": 468.0,
-          "changePercent": 1.92,
+          "close": 25017.28,
+          "change": 129.1,
+          "changePercent": 0.52,
           "trend": "up",
-          "ytd": 7.11
+          "ytd": 7.67
         },
         {
           "name": "道瓊斯",
-          "close": 49574.63,
-          "change": 600.84,
-          "changePercent": 1.23,
+          "close": 49799.83,
+          "change": 225.2,
+          "changePercent": 0.45,
           "trend": "up",
-          "ytd": 2.46
+          "ytd": 2.93
         },
         {
           "name": "羅素2000",
-          "close": 2687.17,
-          "change": 19.31,
-          "changePercent": 0.72,
+          "close": 2695.66,
+          "change": 8.49,
+          "changePercent": 0.32,
           "trend": "up",
-          "ytd": 7.13
+          "ytd": 7.47
         },
         {
           "name": "費城半導體",
-          "close": 10194.41,
-          "change": 14.38,
-          "changePercent": 0.14,
-          "trend": "up",
-          "ytd": 38.37
+          "close": 10125.62,
+          "change": -68.79,
+          "changePercent": -0.67,
+          "trend": "down",
+          "ytd": 37.44
         }
       ]
     },
@@ -515,250 +515,250 @@
   ],
   "news": [
     {
-      "impact": "mid",
-      "sentiment": "bull",
-      "region": "亞洲",
-      "titleZh": "澳股期指受華爾街漲勢及通膨關注推動上揚",
-      "titleEn": "Australian Stock Market Today: ASX Futures Gain On Wall Street Rally And Inflation Focus",
-      "summary": "美股廣泛反彈提振市場情緒，澳洲股市有望強勢開盤，通膨數據成後續焦點。",
-      "source": "Simply Wall St.",
-      "time": "12-20 21:08",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/australian-stock-market-today-asx-210801093.html"
-    },
-    {
-      "impact": "mid",
-      "sentiment": "bear",
-      "region": "美國",
-      "titleZh": "Cash App母公司Block涉洗錢與司法部和解近10億美元",
-      "titleEn": "The company behind Cash App settles with DOJ for almost $1B over money laundering charges",
-      "summary": "Block同意支付9.64億美元和解金，監管風險升高，恐壓抑金融科技股評價。",
-      "source": "CNBC",
-      "time": "Fri, 18 Dec 2026",
-      "url": "https://www.nbcnews.com/business/business-news/company-cash-app-settles-doj-almost-1b-money-laundering-charges-rcna615339"
-    },
-    {
-      "impact": "mid",
-      "sentiment": "bull",
-      "region": "美國",
-      "titleZh": "聖誕行情、AI反彈與本週關鍵觀察重點",
-      "titleEn": "Santa Rally, AI Bounce and Other Key Things to Watch this Week",
-      "summary": "那斯達克脫離修正區間，PCE通膨數據將決定聖誕行情能否延續。",
-      "source": "Barchart",
-      "time": "12-20 18:00",
-      "url": "https://www.barchart.com/story/news/9372261/santa-rally-ai-bounce-and-other-key-things-to-watch-this-week"
-    },
-    {
-      "impact": "low",
-      "sentiment": "bull",
-      "region": "全球",
-      "titleZh": "達利歐稱黃金降風險增報酬，持有至今大幅增值",
-      "titleEn": "Billionaire Ray Dalio Called Gold ‘Risk-Reducing and Return-Enhancing’ in 2019. $100,000 in Gold Then Is Now About $252,000, and It Barely Slipped in the 2020 Crash",
-      "summary": "黃金長期抗跌增值，強化避險配置吸引力，支撐金價與相關資產表現。",
-      "source": "24/7 Wall St.",
-      "time": "12-20 23:44",
-      "url": "https://247wallst.com/personal-finance/2026/12/20/billionaire-ray-dalio-called-gold-risk-reducing-and-return-enhancing-in-2019-100000-in-gold-then-is-now-about-252000-and-it-barely-slipped-in-the-2020-crash/"
-    },
-    {
-      "impact": "low",
-      "sentiment": "bull",
-      "region": "美國",
-      "titleZh": "歷史顯示市場觸底後首年漲幅可觀",
-      "titleEn": "If Another Stock Market Crash Arrives, History Says What the First Year After the Bottom Looks Like",
-      "summary": "1950年以來觸底首年指數漲逾20%，為逢低布局提供歷史依據與信心。",
-      "source": "Motley Fool",
-      "time": "12-20 23:03",
-      "url": "https://www.fool.com/investing/2026/12/20/if-another-stock-market-crash-arrives-history-says-what-the-first-year-after-the-bottom-looks-like/"
-    },
-    {
       "impact": "high",
-      "sentiment": "bear",
-      "region": "美國",
-      "titleZh": "通膨報告惡化，川普經濟與AI驅動股市面臨衝擊",
-      "titleEn": "A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Market",
-      "summary": "通膨居高不下恐迫使利率維持高檔，壓抑AI概念股與整體市場估值。",
-      "source": "Motley Fool",
-      "time": "12-20 16:21",
-      "url": "https://www.fool.com/investing/2026/12/20/damning-new-inflation-report-spells-disaster-for-donald-trump-economy-and-wall-street-ai-fueled-stock-market/"
+      "sentiment": "neutral",
+      "region": "美国",
+      "titleZh": "Anthropic、通胀与圣诞行情：本周三大看点",
+      "titleEn": "Anthropic, Inflation And Santa: 3 Things To Watch",
+      "summary": "标普500三日涨5.9%但仅回到11月18日水平，Anthropic动向与通胀数据将决定涨势能否延续，影响美股短期方向。",
+      "source": "Trefis",
+      "time": "12-21 20:30",
+      "url": "https://www.trefis.com/stock/ant/articles/636985/3-things-to-watch-this-week-anthropic-s-155-inflation-s-0-3-and-santa-s-3-year-miss/2026-12-21"
     },
     {
       "impact": "low",
+      "sentiment": "bear",
+      "region": "美国",
+      "titleZh": "58岁X世代持80万美元401(k)全现金，退休前损失约30.8万",
+      "titleEn": "He’s Gen X and Has Survived Three Market Crashes, So at 58 He Keeps His $800,000 401(k) in Cash. Playing It Safe Costs Him About $308,000 Before He Even Retires",
+      "summary": "因三次股灾恐惧转向现金，隐性机会成本约30.8万美元，反映避险过度对长期退休资产的侵蚀，利空现金配置策略。",
+      "source": "24/7 Wall St.",
+      "time": "12-21 22:01",
+      "url": "https://247wallst.com/personal-finance/2026/12/21/hes-gen-x-and-has-survived-three-market-crashes-so-at-58-he-keeps-his-800000-401k-in-cash-playing-it-safe-costs-him-about-308000-before-he-even-retires/"
+    },
+    {
+      "impact": "mid",
       "sentiment": "neutral",
-      "region": "美國",
-      "titleZh": "若2027年市場崩盤，五檔股票值得逢低布局",
-      "titleEn": "If a Market Crash Is Coming in 2027, Here Are 5 Stocks I'm Loading Up On",
-      "summary": "投資人聚焦優質但高估值個股，反映對潛在回檔的防禦性布局思維。",
+      "region": "全球",
+      "titleZh": "若股灾将至，巴菲特称投资者应做这第一件事",
+      "titleEn": "If a Stock Market Crash Is Coming, Warren Buffett Said This Is the No. 1 Move Investors Should Make",
+      "summary": "巴菲特经典建议在当前高估值环境更受关注，强化价值投资与长期持有理念，对市场情绪偏中性偏多。",
       "source": "Motley Fool",
-      "time": "12-20 17:20",
-      "url": "https://www.fool.com/investing/2026/12/20/if-a-market-crash-is-coming-in-2027-here-are-5-stocks-i-m-loading-up-on/"
+      "time": "12-21 22:20",
+      "url": "https://www.fool.com/investing/2026/12/21/if-a-stock-market-crash-is-coming-warren-buffett-said-this-is-the-no-1-move-investors-should-make/"
+    },
+    {
+      "impact": "mid",
+      "sentiment": "neutral",
+      "region": "全球",
+      "titleZh": "持有B2Gold？其黄金杠杆是双刃剑",
+      "titleEn": "Own B2Gold? Its Gold Lever Cuts Both Ways",
+      "summary": "B2Gold过去三年对金价波动约2倍杠杆，金价上涨放大收益但下跌同样加剧亏损，提示矿业股风险偏高。",
+      "source": "Trefis",
+      "time": "12-21 17:15",
+      "url": "https://www.trefis.com/stock/btg/articles/637111/own-b2gold-expect-twice-gold-s-move-either-way/2026-12-21"
     },
     {
       "impact": "mid",
       "sentiment": "bear",
-      "region": "美國",
-      "titleZh": "Strategy遭警告2027年恐陷死亡螺旋",
-      "titleEn": "Strategy (MSTR) Drew A Death Spiral Warning Over Its 2027 Survival",
-      "summary": "比特幣若跌破2萬美元，Strategy恐難存續，加密相關股風險升高。",
-      "source": "Simply Wall St.",
-      "time": "12-20 19:08",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-drew-death-spiral-190813699.html"
+      "region": "全球",
+      "titleZh": "比特币正走向史上首次连续两年下跌",
+      "titleEn": "Bitcoin is heading for something it has never done before",
+      "summary": "比特币或首次连续两年年度收跌，MSTR仍增持1500枚，显示机构逆势加仓但市场信心承压，短期偏空。",
+      "source": "Yahoo Finance Video",
+      "time": "12-21 16:55",
+      "url": "https://finance.yahoo.com/video/bitcoin-is-heading-for-something-it-has-never-done-before-165509678.html"
+    },
+    {
+      "impact": "mid",
+      "sentiment": "bear",
+      "region": "全球",
+      "titleZh": "比特币濒临史上首次连续两年年度亏损",
+      "titleEn": "Bitcoin is on the verge of its first-ever back-to-back annual losses",
+      "summary": "比特币将创历史首次连续两年收跌，削弱加密资产避险叙事，或引发资金流出与情绪降温，利空加密市场。",
+      "source": "Yahoo Finance Video",
+      "time": "12-21 16:20",
+      "url": "https://finance.yahoo.com/video/bitcoin-is-on-the-verge-of-its-first-ever-back-to-back-annual-losses-162056504.html"
+    },
+    {
+      "impact": "mid",
+      "sentiment": "bull",
+      "region": "美国",
+      "titleZh": "Strategy在回调中持续增持比特币",
+      "titleEn": "Strategy keeps stacking bitcoin through the drawdown",
+      "summary": "MSTR再购1500枚比特币并回购3.28亿美元优先股，显示杠杆策略延续，对BTC构成一定支撑但风险敞口扩大。",
+      "source": "Yahoo Finance Video",
+      "time": "12-21 17:00",
+      "url": "https://finance.yahoo.com/video/strategy-keeps-stacking-bitcoin-drawdown-170000989.html"
+    },
+    {
+      "impact": "low",
+      "sentiment": "bear",
+      "region": "全球",
+      "titleZh": "量子风险聚焦早期比特币矿工地址",
+      "titleEn": "Quantum risk puts early bitcoin miners' addresses in focus",
+      "summary": "30天内156万枚比特币从量子暴露地址转出，仍有561万枚暴露，量子安全担忧或引发长期持有者调仓，偏空。",
+      "source": "Yahoo Finance Video",
+      "time": "12-21 17:30",
+      "url": "https://finance.yahoo.com/video/quantum-risk-puts-early-bitcoin-173000495.html"
     },
     {
       "impact": "low",
       "sentiment": "neutral",
-      "region": "全球",
-      "titleZh": "AI橢圓曲線論文對比特幣威脅幾何？",
-      "titleEn": "Is the AI Elliptic Curve Paper Really of ‘Zero Practical Concern’ for Bitcoin?",
-      "summary": "安全專家爭論AI論文風險，短期不致引發拋售，但比特幣安全疑慮升溫。",
-      "source": "Unchained",
-      "time": "12-20 22:00",
-      "url": "https://unchainedcrypto.com/is-the-ai-elliptic-curve-paper-really-of-zero-practical-concern-for-bitcoin/"
-    },
-    {
-      "impact": "low",
-      "sentiment": "neutral",
-      "region": "全球",
-      "titleZh": "央行大量持有黃金，退休帳戶是否該配置？",
-      "titleEn": "Central Banks Own Tons of Gold. Should Your Retirement Account Own Any?",
-      "summary": "央行持續購金強化黃金避險地位，惟退休配置需考量流動性與提領需求。",
+      "region": "美国",
+      "titleZh": "66岁将半数IRA转黄金：错在配置而非金价",
+      "titleEn": "He Moved Half His IRA Into Gold at 66. The Allocation, Not the Gold Price, Was the Mistake.",
+      "summary": "退休工程师半数IRA配置黄金，提取顺序风险大于金价波动，凸显退休组合配置与流动性管理的重要性。",
       "source": "24/7 Wall St.",
-      "time": "12-20 15:00",
-      "url": "https://247wallst.com/personal-finance/2026/12/20/central-banks-own-tons-of-gold-should-your-retirement-account-own-any/"
+      "time": "12-21 15:00",
+      "url": "https://247wallst.com/personal-finance/2026/12/21/he-moved-half-his-ira-into-gold-at-66-the-allocation-not-the-gold-price-was-the-mistake/"
+    },
+    {
+      "impact": "low",
+      "sentiment": "bull",
+      "region": "美国",
+      "titleZh": "69岁退休者10万美元金币IRA现值34.3万",
+      "titleEn": "A 69-Year-Old Retiree Bought 93 Gold Coins in Her IRA for About $100,000 in 2016. They’re Now Worth About $343,000, and Her Required Withdrawals Can Come Out in Coins",
+      "summary": "2016年10万美元金币IRA现约34.3万美元，实物金币可满足强制提取，展示黄金IRA的长期保值与提取灵活性。",
+      "source": "24/7 Wall St.",
+      "time": "12-21 04:17",
+      "url": "https://247wallst.com/personal-finance/2026/12/20/a-69-year-old-retiree-bought-93-gold-coins-in-her-ira-for-about-100000-in-2016-theyre-now-worth-about-343000-and-her-required-withdrawals-can-come-out-in-coins/"
     }
   ],
   "commodities": [
     {
       "name": "黃金",
-      "price": 3702.7,
-      "change": 24.8,
-      "changePercent": 0.67,
-      "trend": "up"
-    },
-    {
-      "name": "白銀",
-      "price": 43.64,
-      "change": 0.89,
-      "changePercent": 2.09,
-      "trend": "strong_up"
-    },
-    {
-      "name": "原油(WTI)",
-      "price": 80.91,
-      "change": -0.34,
-      "changePercent": -0.42,
+      "price": 3631.9,
+      "change": -46.0,
+      "changePercent": -1.25,
       "trend": "down"
     },
     {
+      "name": "白銀",
+      "price": 42.31,
+      "change": -0.44,
+      "changePercent": -1.02,
+      "trend": "down"
+    },
+    {
+      "name": "原油(WTI)",
+      "price": 81.77,
+      "change": 0.52,
+      "changePercent": 0.64,
+      "trend": "up"
+    },
+    {
       "name": "布蘭特原油",
-      "price": 88.03,
-      "change": -1.99,
-      "changePercent": -2.21,
-      "trend": "strong_down"
+      "price": 88.78,
+      "change": -1.24,
+      "changePercent": -1.38,
+      "trend": "down"
     },
     {
       "name": "銅",
       "price": 5.49,
       "change": 0.11,
-      "changePercent": 2.08,
-      "trend": "strong_up"
+      "changePercent": 1.96,
+      "trend": "up"
     },
     {
       "name": "天然氣",
-      "price": 3.53,
-      "change": -0.05,
-      "changePercent": -1.26,
+      "price": 3.51,
+      "change": -0.07,
+      "changePercent": -1.82,
       "trend": "down"
     }
   ],
   "forex": [
     {
       "name": "美元指數",
-      "rate": 106.272,
-      "change": -0.018,
-      "changePercent": -0.02,
+      "rate": 106.174,
+      "change": -0.116,
+      "changePercent": -0.11,
       "trend": "down"
     },
     {
       "name": "EUR/USD",
-      "rate": 1.0731,
-      "change": 0.0059,
-      "changePercent": 0.55,
-      "trend": "up"
-    },
-    {
-      "name": "USD/JPY",
-      "rate": 161.496,
-      "change": -0.648,
-      "changePercent": -0.4,
+      "rate": 1.0681,
+      "change": -0.005,
+      "changePercent": -0.47,
       "trend": "down"
     },
     {
-      "name": "GBP/USD",
-      "rate": 1.2792,
-      "change": 0.0032,
-      "changePercent": 0.25,
+      "name": "USD/JPY",
+      "rate": 161.691,
+      "change": 0.195,
+      "changePercent": 0.12,
       "trend": "up"
+    },
+    {
+      "name": "GBP/USD",
+      "rate": 1.2783,
+      "change": -0.0009,
+      "changePercent": -0.07,
+      "trend": "down"
     },
     {
       "name": "USD/CNY",
       "rate": 6.7052,
-      "change": -0.0058,
-      "changePercent": -0.09,
-      "trend": "down"
+      "change": 0.0,
+      "changePercent": 0.0,
+      "trend": "neutral"
     },
     {
       "name": "USD/TWD",
-      "rate": 33.0989,
-      "change": 0.0319,
-      "changePercent": 0.1,
+      "rate": 33.1038,
+      "change": 0.0049,
+      "changePercent": 0.01,
       "trend": "up"
     }
   ],
   "bonds": [
     {
       "name": "美國3月期",
-      "yield": 4.29,
-      "change": 0.01,
-      "changePercent": 0.23,
+      "yield": 4.303,
+      "change": 0.013,
+      "changePercent": 0.3,
       "trend": "up"
     },
     {
       "name": "美國5年期",
-      "yield": 4.818,
-      "change": 0.013,
-      "changePercent": 0.27,
+      "yield": 4.854,
+      "change": 0.036,
+      "changePercent": 0.75,
       "trend": "up"
     },
     {
       "name": "美國10年期",
-      "yield": 4.979,
-      "change": 0.008,
-      "changePercent": 0.16,
+      "yield": 5.01,
+      "change": 0.031,
+      "changePercent": 0.62,
       "trend": "up"
     },
     {
       "name": "美國30年期",
-      "yield": 5.372,
-      "change": 0.008,
-      "changePercent": 0.15,
+      "yield": 5.399,
+      "change": 0.027,
+      "changePercent": 0.5,
       "trend": "up"
     }
   ],
   "sentiment": {
     "fearGreed": {
-      "current": 40.4,
-      "previous": 32.0,
-      "weekAgo": 27.8,
-      "monthAgo": 29.9,
-      "yearAgo": 42.4,
+      "current": 40.1,
+      "previous": 38.6,
+      "weekAgo": 25.8,
+      "monthAgo": 18.6,
+      "yearAgo": 44.2,
       "label": "fear"
     },
     "vix": {
-      "value": 17.39,
+      "value": 17.0,
       "label": "中波動"
     },
-    "tenYearYield": 4.979,
-    "dollarIndex": 106.27,
-    "yieldSpread": 0.161,
+    "tenYearYield": 5.01,
+    "dollarIndex": 106.17,
+    "yieldSpread": 0.156,
     "economicCycle": {
       "phase": "recession",
       "phaseZh": "衰退期",
@@ -1241,58 +1241,58 @@
     {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "price": 47046.84,
-      "change": 1344.01,
-      "changePercent": 2.94,
-      "trend": "strong_up"
+      "price": 46406.33,
+      "change": -640.51,
+      "changePercent": -1.36,
+      "trend": "down"
     },
     {
       "name": "Ethereum",
       "symbol": "ETH",
-      "price": 1563.36,
-      "change": 48.57,
-      "changePercent": 3.21,
-      "trend": "strong_up"
+      "price": 1540.16,
+      "change": -23.2,
+      "changePercent": -1.48,
+      "trend": "down"
     },
     {
       "name": "BNB",
       "symbol": "BNB",
-      "price": 454.0,
-      "change": 11.12,
-      "changePercent": 2.51,
-      "trend": "strong_up"
+      "price": 450.84,
+      "change": -3.16,
+      "changePercent": -0.7,
+      "trend": "down"
     },
     {
       "name": "Solana",
       "symbol": "SOL",
-      "price": 60.28,
-      "change": 2.59,
-      "changePercent": 4.49,
-      "trend": "strong_up"
+      "price": 59.44,
+      "change": -0.84,
+      "changePercent": -1.39,
+      "trend": "down"
     },
     {
       "name": "XRP",
       "symbol": "XRP",
-      "price": 0.79,
-      "change": 0.02,
-      "changePercent": 3.06,
-      "trend": "strong_up"
+      "price": 0.78,
+      "change": -0.02,
+      "changePercent": -2.02,
+      "trend": "strong_down"
     },
     {
       "name": "Cardano",
       "symbol": "ADA",
       "price": 0.13,
-      "change": 0.0,
-      "changePercent": 2.04,
-      "trend": "strong_up"
+      "change": -0.0,
+      "changePercent": -0.91,
+      "trend": "down"
     },
     {
       "name": "Dogecoin",
       "symbol": "DOGE",
       "price": 0.05,
-      "change": 0.0,
-      "changePercent": 4.62,
-      "trend": "strong_up"
+      "change": -0.0,
+      "changePercent": -2.72,
+      "trend": "strong_down"
     }
   ]
 }
